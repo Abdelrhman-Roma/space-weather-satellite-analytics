@@ -1,0 +1,41 @@
+,missing_count
+timestamp,0
+v_in_0,0
+c_in_0,0
+v_in_1,0
+c_in_1,0
+Panel1_Voltage_V,0
+Panel1_Current_A,0
+Panel1_Power_W,0
+Panel2_Voltage_V,0
+Panel2_Current_A,0
+Panel2_Power_W,0
+Total_Solar_Power_W,0
+timestamp_dt,0
+spaceweather_timestamp_original,15
+P1 (Protons/cm^2 - s^-1 - sr),35
+P5 (Protons/cm^2 - s^-1 - sr),35
+P10 (Protons/cm^2 - s^-1 - sr),35
+P30 (Protons/cm^2 - s^-1 - sr),35
+P50 (Protons/cm^2 - s^-1 - sr),35
+P100 (Protons/cm^2 - s^-1 - sr),35
+E_8 (Electrons/cm^2 - s^-1 - sr),38876
+E2_0 (Electrons/cm^2 - s^-1 - sr),25
+E4_0 (Electrons/cm^2 - s^-1 - sr),38876
+Proton density (particles/cm³),1475
+Proton Temp (Kelvin),1475
+SW_density (p/cc),15
+SW_speed (km/s),15
+SW_temperature (K),15
+AE,15
+AL,15
+AU,15
+SYM_D,15
+SYM_H,15
+ASY_D,15
+ASY_H,15
+BGSEc._1 (nT),15
+BGSEc._2 (nT),15
+BGSEc._3 (nT),15
+spaceweather_timestamp_dt,15
+spaceweather_time_offset,15
