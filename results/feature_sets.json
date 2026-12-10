@@ -1,0 +1,55 @@
+{
+  "current": [
+    "power_now"
+  ],
+  "short_history": [
+    "power_now",
+    "power_lag_5",
+    "power_lag_90",
+    "mean_15"
+  ],
+  "telemetry": [
+    "power_now",
+    "power_lag_5",
+    "power_lag_15",
+    "power_lag_30",
+    "power_lag_45",
+    "power_lag_90",
+    "change_5",
+    "mean_5",
+    "mean_15"
+  ],
+  "weather": [
+    "SYM_H_lag_5",
+    "SYM_H_lag_30",
+    "AE_lag_5",
+    "AE_lag_30",
+    "SW_speed (km/s)_lag_5",
+    "SW_speed (km/s)_lag_30",
+    "SW_density (p/cc)_lag_5",
+    "SW_density (p/cc)_lag_30",
+    "P10 (Protons/cm^2 - s^-1 - sr)_lag_5",
+    "P10 (Protons/cm^2 - s^-1 - sr)_lag_30"
+  ],
+  "combined": [
+    "power_now",
+    "power_lag_5",
+    "power_lag_15",
+    "power_lag_30",
+    "power_lag_45",
+    "power_lag_90",
+    "change_5",
+    "mean_5",
+    "mean_15",
+    "SYM_H_lag_5",
+    "SYM_H_lag_30",
+    "AE_lag_5",
+    "AE_lag_30",
+    "SW_speed (km/s)_lag_5",
+    "SW_speed (km/s)_lag_30",
+    "SW_density (p/cc)_lag_5",
+    "SW_density (p/cc)_lag_30",
+    "P10 (Protons/cm^2 - s^-1 - sr)_lag_5",
+    "P10 (Protons/cm^2 - s^-1 - sr)_lag_30"
+  ]
+}

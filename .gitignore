@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+results/fitted_models.joblib
+.presentation-build/
+/data/processed/modeling_table.csv
+/results/test_predictions.csv
+/Course-Challenge.pdf
+/Space_Weather_Project_Remaining_Work_Roadmap.pdf
+/.chart-data-*/
+/weather-verify-*/

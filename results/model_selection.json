@@ -1,0 +1,20 @@
+{
+  "Random Forest": {
+    "algorithm": "Random Forest",
+    "group": "telemetry",
+    "size": 14,
+    "validation_mae_w": 0.7066076272779365
+  },
+  "Histogram Boosting": {
+    "algorithm": "Histogram Boosting",
+    "group": "telemetry",
+    "size": 31,
+    "validation_mae_w": 0.7091211994863862
+  },
+  "Weather experiment": {
+    "algorithm": "Random Forest",
+    "group": "combined",
+    "size": 14,
+    "validation_mae_w": 0.7065830923072908
+  }
+}
